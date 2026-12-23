@@ -1,7 +1,7 @@
 <a href="https://yanlynnx.github.io/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="YanLynnx · Independent Developer" src="assets/banner-light.svg" width="100%">
+    <img alt="YanLynn · Independent Developer" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -9,9 +9,9 @@
   <a href="https://yanlynnx.github.io/">个人网站</a>　·　<a href="https://yanlynnx.github.io/#notes">开发手记</a>　·　<a href="README.en.md">English</a>
 </p>
 
-<img src="assets/lynx.webp" align="right" width="124" alt="YanLynnx">
+<img src="assets/shiba.webp" align="right" width="124" alt="穿着蓝卫衣写代码的柴犬">
 
-### 你好，我是 YanLynnx。
+### 你好，我是 YanLynn。
 
 我喜欢用 Swift 做小工具。最近两款都住在 Mac 的菜单栏里。
 

@@ -1,7 +1,7 @@
 <a href="https://yanlynnx.github.io/?lang=en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="YanLynnx · Independent Developer" src="assets/banner-light.svg" width="100%">
+    <img alt="YanLynn · Independent Developer" src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -9,9 +9,9 @@
   <a href="https://yanlynnx.github.io/?lang=en">Website</a>　·　<a href="https://yanlynnx.github.io/?lang=en#notes">Notes</a>　·　<a href="README.md">简体中文</a>
 </p>
 
-<img src="assets/lynx.webp" align="right" width="124" alt="YanLynnx">
+<img src="assets/shiba.webp" align="right" width="124" alt="A Shiba Inu coding in a blue hoodie">
 
-### Hi, I’m YanLynnx.
+### Hi, I’m YanLynn.
 
 I build small tools in Swift. My two latest apps live in the Mac menu bar.
 
