@@ -9,7 +9,7 @@
   <a href="https://yanlynnx.github.io/?lang=en">Website</a>　·　<a href="https://yanlynnx.github.io/?lang=en#notes">Notes</a>　·　<a href="README.md">简体中文</a>
 </p>
 
-<img src="assets/lynx.png" align="right" width="124" alt="YanLynnx">
+<img src="assets/lynx.webp" align="right" width="124" alt="YanLynnx">
 
 ### Hi, I’m YanLynnx.
 
@@ -21,7 +21,7 @@ I build small tools in Swift. My two latest apps live in the Mac menu bar.
 
 ## Open source
 
-<img width="56" align="left" src="assets/spacescale-icon.png" alt="">
+<img width="56" align="left" src="assets/spacescale-icon.webp" alt="">
 
 **[SpaceScale](https://github.com/yanlynnx/SpaceScale)**　[Download ↗](https://github.com/yanlynnx/SpaceScale/releases/latest) · [Preview](https://yanlynnx.github.io/?lang=en#spacescale)
 
@@ -29,7 +29,7 @@ Set a resolution and HiDPI scale per Space on each display. Switch Spaces to app
 
 <br clear="both">
 
-<img width="56" align="left" src="assets/aiquotabar-icon.png" alt="">
+<img width="56" align="left" src="assets/aiquotabar-icon.webp" alt="">
 
 **[AIQuotaBar](https://github.com/yanlynnx/AIQuotaBar)**　[Download ↗](https://github.com/yanlynnx/AIQuotaBar/releases/latest) · [Preview](https://yanlynnx.github.io/?lang=en#aiquotabar)
 

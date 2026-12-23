@@ -9,7 +9,7 @@
   <a href="https://yanlynnx.github.io/">个人网站</a>　·　<a href="https://yanlynnx.github.io/#notes">开发手记</a>　·　<a href="README.en.md">English</a>
 </p>
 
-<img src="assets/lynx.png" align="right" width="124" alt="YanLynnx">
+<img src="assets/lynx.webp" align="right" width="124" alt="YanLynnx">
 
 ### 你好，我是 YanLynnx。
 
@@ -21,7 +21,7 @@
 
 ## 开源作品
 
-<img width="56" align="left" src="assets/spacescale-icon.png" alt="">
+<img width="56" align="left" src="assets/spacescale-icon.webp" alt="">
 
 **[SpaceScale](https://github.com/yanlynnx/SpaceScale)**　[下载 ↗](https://github.com/yanlynnx/SpaceScale/releases/latest) · [预览](https://yanlynnx.github.io/#spacescale)
 
@@ -29,7 +29,7 @@
 
 <br clear="both">
 
-<img width="56" align="left" src="assets/aiquotabar-icon.png" alt="">
+<img width="56" align="left" src="assets/aiquotabar-icon.webp" alt="">
 
 **[AIQuotaBar](https://github.com/yanlynnx/AIQuotaBar)**　[下载 ↗](https://github.com/yanlynnx/AIQuotaBar/releases/latest) · [预览](https://yanlynnx.github.io/#aiquotabar)
 
