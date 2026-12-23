@@ -1,0 +1,2 @@
+SpaceScale
+Copyright 2026 SpaceScale contributors
